@@ -20,3 +20,36 @@ Workshops: Organizing workshops with stakeholders to discuss and gather requirem
 Observation: Observing end-users in their working environment to understand their needs.
 Document Analysis: Reviewing existing documentation and systems to understand current functionalities and requirements.
 
+2. Requirement Elicitation; This is the phase during which brainstorming is done to come up with ideas and gather requirements. Prototypes are also generated during this stage to help stakeholders visualize the system and make changes where necessary.
+
+3. Requirement Documentation; During this stage, the requirement specification documentatiion, a detailed document that lists all functional and non-functional requirements, is made. In addition, user stories and user cases are created at this stage.
+
+4. Requirement Analysis and Modeling; During this stage, the requirements listed are sorted based on priorities as well as tested for which ones are more feasible. Adjustments are then made based on the findings at this stage. Data flow diagrams are also developed at this stage to properly visualize requirements.
+
+5. Requirement Validation; This is the final stage of requirement analysis. The requirements brought forward by stakeholders and agreed on by devs are finalized at this stage. The acceptance criterias for all requirements are clearly outlined during this stage.
+
+
+## Types of requirements.
+
+# 1.Functional Requirements;
+These requirements describe the core or technical functions of the system in terms of what exactly it should do. For instance, when designing an accomodation or hotel booking system, user authentication, property search, booking system, user registration would all fall under functional requirements.
+
+# 2. Non-Functional Requirements;
+These requirements describe how the system should perform in terms of security, privacy and usability.
+
+
+
+## Use Case Diagrams
+These are diagrams that depict how certain actors (users) may interact with our system to perform specific actions.
+An example of a use case diagram for an accomodation reservation system is provided below.
+<img width="651" height="596" alt=" alx-booking-uc drawio" src="https://github.com/user-attachments/assets/fa0b87b8-7579-425f-a0ab-ad9c8c9e3e27" />
+
+
+
+## Acceptance Criteria
+
+
+
+
+
+
