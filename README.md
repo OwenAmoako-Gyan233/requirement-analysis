@@ -48,6 +48,13 @@ An example of a use case diagram for an accomodation reservation system is provi
 
 ## Acceptance Criteria
 
+Acceptance criteria are conditions that a feature must meet to be accepted by the stakeholders. For our booking system, the acceptance criteria can include the followin.
+1. The system should be easy to use, users should be able to perform property searches, select favorite ones and make payment within a 3 minute window and less than 6 clicks.
+2. The system should be able to handle over 500 concurrent users at any point in time without crashing.
+3. The system should be not be suceptible to cyber attacks and user data should be encrypted to prevent any information leakage.
+
+
+These conditions, as well as functional and non-functional ones can be used to gauge how much of a success the booking/reservation platform was.
 
 
 
